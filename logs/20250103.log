@@ -1,0 +1,1108 @@
+[32m[2025-01-03 14:26:48,317] [INFO] [basepage.py-50 line] ：在 百度首页_输入搜索内容 行为，等待元素：('id', 'kw') 存在。[0m
+[32m[2025-01-03 14:26:48,325] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981372833251953[0m
+[32m[2025-01-03 14:26:48,326] [INFO] [basepage.py-81 line] ：在 百度首页_输入搜索内容 行为，查找元素：('id', 'kw')[0m
+[32m[2025-01-03 14:26:48,330] [INFO] [basepage.py-108 line] ：在 百度首页_输入搜索内容 行为，给元素：('id', 'kw') 输入文本值：selenium webdriver[0m
+[32m[2025-01-03 14:26:48,554] [INFO] [basepage.py-50 line] ：在 百度首页_点击搜索按钮 行为，等待元素：('id', 'su') 存在。[0m
+[32m[2025-01-03 14:26:48,563] [INFO] [basepage.py-62 line] ：等待耗时为：0.007979393005371094[0m
+[32m[2025-01-03 14:26:48,564] [INFO] [basepage.py-81 line] ：在 百度首页_点击搜索按钮 行为，查找元素：('id', 'su')[0m
+[32m[2025-01-03 14:26:48,568] [INFO] [basepage.py-97 line] ：在 百度首页_点击搜索按钮 行为，点击元素：('id', 'su')[0m
+[32m[2025-01-03 14:30:17,832] [INFO] [basepage.py-50 line] ：在 百度首页_输入搜索内容 行为，等待元素：('id', 'kw') 存在。[0m
+[32m[2025-01-03 14:30:17,839] [INFO] [basepage.py-62 line] ：等待耗时为：0.007977962493896484[0m
+[32m[2025-01-03 14:30:17,839] [INFO] [basepage.py-81 line] ：在 百度首页_输入搜索内容 行为，查找元素：('id', 'kw')[0m
+[32m[2025-01-03 14:30:17,844] [INFO] [basepage.py-108 line] ：在 百度首页_输入搜索内容 行为，给元素：('id', 'kw') 输入文本值：selenium webdriver[0m
+[32m[2025-01-03 14:30:18,038] [INFO] [basepage.py-50 line] ：在 百度首页_点击搜索按钮 行为，等待元素：('id', 'su') 存在。[0m
+[32m[2025-01-03 14:30:18,045] [INFO] [basepage.py-62 line] ：等待耗时为：0.006982088088989258[0m
+[32m[2025-01-03 14:30:18,045] [INFO] [basepage.py-81 line] ：在 百度首页_点击搜索按钮 行为，查找元素：('id', 'su')[0m
+[32m[2025-01-03 14:30:18,049] [INFO] [basepage.py-97 line] ：在 百度首页_点击搜索按钮 行为，点击元素：('id', 'su')[0m
+[32m[2025-01-03 14:30:18,177] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\('id', 'su')_2025-01-03-14-30-18.png[0m
+[32m[2025-01-03 14:31:11,967] [INFO] [basepage.py-50 line] ：在 百度首页_输入搜索内容 行为，等待元素：('id', 'kw') 存在。[0m
+[32m[2025-01-03 14:31:11,975] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981372833251953[0m
+[32m[2025-01-03 14:31:11,975] [INFO] [basepage.py-81 line] ：在 百度首页_输入搜索内容 行为，查找元素：('id', 'kw')[0m
+[32m[2025-01-03 14:31:11,981] [INFO] [basepage.py-108 line] ：在 百度首页_输入搜索内容 行为，给元素：('id', 'kw') 输入文本值：selenium webdriver[0m
+[32m[2025-01-03 14:31:12,194] [INFO] [basepage.py-50 line] ：在 百度首页_点击搜索按钮 行为，等待元素：('id', 'su') 存在。[0m
+[32m[2025-01-03 14:31:12,204] [INFO] [basepage.py-62 line] ：等待耗时为：0.009973526000976562[0m
+[32m[2025-01-03 14:31:12,204] [INFO] [basepage.py-81 line] ：在 百度首页_点击搜索按钮 行为，查找元素：('id', 'su')[0m
+[32m[2025-01-03 14:31:12,208] [INFO] [basepage.py-97 line] ：在 百度首页_点击搜索按钮 行为，点击元素：('id', 'su')[0m
+[32m[2025-01-03 14:31:12,349] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\百度首页_点击搜索按钮_2025-01-03-14-31-12.png[0m
+[32m[2025-01-03 14:31:54,167] [INFO] [basepage.py-50 line] ：在 百度首页_输入搜索内容 行为，等待元素：('id', 'kw') 存在。[0m
+[32m[2025-01-03 14:31:54,175] [INFO] [basepage.py-62 line] ：等待耗时为：0.007979869842529297[0m
+[32m[2025-01-03 14:31:54,176] [INFO] [basepage.py-81 line] ：在 百度首页_输入搜索内容 行为，查找元素：('id', 'kw')[0m
+[32m[2025-01-03 14:31:54,180] [INFO] [basepage.py-108 line] ：在 百度首页_输入搜索内容 行为，给元素：('id', 'kw') 输入文本值：selenium webdriver[0m
+[32m[2025-01-03 14:31:54,395] [INFO] [basepage.py-50 line] ：在 百度首页_点击搜索按钮 行为，等待元素：('id', 'su') 存在。[0m
+[32m[2025-01-03 14:31:54,402] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981849670410156[0m
+[32m[2025-01-03 14:31:54,402] [INFO] [basepage.py-81 line] ：在 百度首页_点击搜索按钮 行为，查找元素：('id', 'su')[0m
+[32m[2025-01-03 14:31:54,407] [INFO] [basepage.py-97 line] ：在 百度首页_点击搜索按钮 行为，点击元素：('id', 'su')[0m
+[32m[2025-01-03 14:31:57,658] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\百度首页_点击搜索按钮_2025-01-03-14-31-57.png[0m
+[32m[2025-01-03 16:24:52,769] [INFO] [handle_request.py-12 line] ：请求的URL:http://me-test-gateway.xd.local/admin/captchaImage[0m
+[32m[2025-01-03 16:24:52,770] [INFO] [handle_request.py-14 line] ：请求数据:None[0m
+[32m[2025-01-03 16:24:52,770] [INFO] [handle_request.py-16 line] ：请求头:{'Accept': 'application/json, text/plain, */*', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Cache-Control': 'no-cache', 'Connection': 'keep-alive', 'Offset': '-36000', 'Origin': 'http://me-test-admin-dev.xd.local', 'Pragma': 'no-cache', 'Referer': 'http://me-test-admin-dev.xd.local/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'language': 'zh_CN', 'way': 'WEB'}[0m
+[32m[2025-01-03 16:24:52,807] [INFO] [handle_request.py-22 line] ：响应数据为：{'msg': '操作成功', 'img': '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', 'code': 200, 'uuid': 'b62bcb8e8aa44277b6c32fa9e0e643e3'}[0m
+[32m[2025-01-03 16:26:51,280] [INFO] [handle_request.py-12 line] ：请求的URL:http://me-test-gateway.xd.local/admin/captchaImage[0m
+[32m[2025-01-03 16:26:51,280] [INFO] [handle_request.py-14 line] ：请求数据:None[0m
+[32m[2025-01-03 16:26:51,280] [INFO] [handle_request.py-16 line] ：请求头:{'Accept': 'application/json, text/plain, */*', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Cache-Control': 'no-cache', 'Connection': 'keep-alive', 'Offset': '-36000', 'Origin': 'http://me-test-admin-dev.xd.local', 'Pragma': 'no-cache', 'Referer': 'http://me-test-admin-dev.xd.local/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'language': 'zh_CN', 'way': 'WEB'}[0m
+[32m[2025-01-03 16:26:51,302] [INFO] [handle_request.py-22 line] ：响应数据为：{'msg': '操作成功', 'img': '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', 'code': 200, 'uuid': '983e2640da9946a5b7fb8c19342d203d'}[0m
+[32m[2025-01-03 16:26:55,260] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 16:26:55,269] [INFO] [basepage.py-62 line] ：等待耗时为：0.008974790573120117[0m
+[32m[2025-01-03 16:26:55,269] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 16:26:55,278] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 16:26:55,346] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 16:26:55,353] [INFO] [basepage.py-62 line] ：等待耗时为：0.006980180740356445[0m
+[32m[2025-01-03 16:26:55,353] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 16:26:55,357] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 16:26:55,402] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 16:26:55,409] [INFO] [basepage.py-62 line] ：等待耗时为：0.005982637405395508[0m
+[32m[2025-01-03 16:26:55,410] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 16:26:55,413] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：0[0m
+[32m[2025-01-03 16:26:55,450] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 16:26:55,457] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981372833251953[0m
+[32m[2025-01-03 16:26:55,457] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 16:26:55,462] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 16:26:55,498] [INFO] [basepage.py-50 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 存在。[0m
+[32m[2025-01-03 16:26:55,506] [INFO] [basepage.py-62 line] ：等待耗时为：0.007978439331054688[0m
+[32m[2025-01-03 16:26:55,506] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 16:26:55,515] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[31m[2025-01-03 16:26:55,524] [ERROR] [basepage.py-113 line] ：元素输入文本失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 110, in input_text
+    ele.clear()
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in clear
+    self._execute(Command.CLEAR_ELEMENT)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 395, in _execute
+    return self._parent.execute(command, params)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x00007FF616FFFB05+28789]
+	(No symbol) [0x00007FF616F686E0]
+	(No symbol) [0x00007FF616E05759]
+	(No symbol) [0x00007FF616E4EBD5]
+	(No symbol) [0x00007FF616E7F43A]
+	(No symbol) [0x00007FF616E4C5B6]
+	(No symbol) [0x00007FF616E7F650]
+	(No symbol) [0x00007FF616E9F654]
+	(No symbol) [0x00007FF616E7F1E3]
+	(No symbol) [0x00007FF616E4A938]
+	(No symbol) [0x00007FF616E4BAA1]
+	GetHandleVerifier [0x00007FF61733933D+3410093]
+	GetHandleVerifier [0x00007FF61734E7DD+3497293]
+	GetHandleVerifier [0x00007FF617342A73+3448803]
+	GetHandleVerifier [0x00007FF6170C7BBB+848171]
+	(No symbol) [0x00007FF616F73C3F]
+	(No symbol) [0x00007FF616F6F6E4]
+	(No symbol) [0x00007FF616F6F87D]
+	(No symbol) [0x00007FF616F5ED49]
+	BaseThreadInitThunk [0x00007FF945C97374+20]
+	RtlUserThreadStart [0x00007FF945F7CC91+33]
+
+[32m[2025-01-03 16:26:55,653] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\输入谷歌验证码_2025-01-03-16-26-55.png[0m
+[32m[2025-01-03 16:27:26,623] [INFO] [handle_request.py-12 line] ：请求的URL:http://me-test-gateway.xd.local/admin/captchaImage[0m
+[32m[2025-01-03 16:27:26,623] [INFO] [handle_request.py-14 line] ：请求数据:None[0m
+[32m[2025-01-03 16:27:26,623] [INFO] [handle_request.py-16 line] ：请求头:{'Accept': 'application/json, text/plain, */*', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Cache-Control': 'no-cache', 'Connection': 'keep-alive', 'Offset': '-36000', 'Origin': 'http://me-test-admin-dev.xd.local', 'Pragma': 'no-cache', 'Referer': 'http://me-test-admin-dev.xd.local/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'language': 'zh_CN', 'way': 'WEB'}[0m
+[32m[2025-01-03 16:27:26,649] [INFO] [handle_request.py-22 line] ：响应数据为：{'msg': '操作成功', 'img': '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', 'code': 200, 'uuid': '6e37dae85f7d4e709a4fee63906457fc'}[0m
+[32m[2025-01-03 16:27:30,938] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 16:27:30,946] [INFO] [basepage.py-62 line] ：等待耗时为：0.007979393005371094[0m
+[32m[2025-01-03 16:27:30,947] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 16:27:30,954] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 16:27:31,023] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 16:27:31,030] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981611251831055[0m
+[32m[2025-01-03 16:27:31,031] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 16:27:31,035] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 16:27:31,080] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 16:27:31,087] [INFO] [basepage.py-62 line] ：等待耗时为：0.006980180740356445[0m
+[32m[2025-01-03 16:27:31,087] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 16:27:31,091] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：12[0m
+[32m[2025-01-03 16:27:31,132] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 16:27:31,139] [INFO] [basepage.py-62 line] ：等待耗时为：0.0069811344146728516[0m
+[32m[2025-01-03 16:27:31,139] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 16:27:31,142] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 16:27:31,179] [INFO] [basepage.py-50 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 存在。[0m
+[32m[2025-01-03 16:27:31,186] [INFO] [basepage.py-62 line] ：等待耗时为：0.006979703903198242[0m
+[32m[2025-01-03 16:27:31,187] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 16:27:31,190] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[31m[2025-01-03 16:27:31,206] [ERROR] [basepage.py-113 line] ：元素输入文本失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 110, in input_text
+    ele.clear()
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in clear
+    self._execute(Command.CLEAR_ELEMENT)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 395, in _execute
+    return self._parent.execute(command, params)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x00007FF616FFFB05+28789]
+	(No symbol) [0x00007FF616F686E0]
+	(No symbol) [0x00007FF616E05759]
+	(No symbol) [0x00007FF616E4EBD5]
+	(No symbol) [0x00007FF616E7F43A]
+	(No symbol) [0x00007FF616E4C5B6]
+	(No symbol) [0x00007FF616E7F650]
+	(No symbol) [0x00007FF616E9F654]
+	(No symbol) [0x00007FF616E7F1E3]
+	(No symbol) [0x00007FF616E4A938]
+	(No symbol) [0x00007FF616E4BAA1]
+	GetHandleVerifier [0x00007FF61733933D+3410093]
+	GetHandleVerifier [0x00007FF61734E7DD+3497293]
+	GetHandleVerifier [0x00007FF617342A73+3448803]
+	GetHandleVerifier [0x00007FF6170C7BBB+848171]
+	(No symbol) [0x00007FF616F73C3F]
+	(No symbol) [0x00007FF616F6F6E4]
+	(No symbol) [0x00007FF616F6F87D]
+	(No symbol) [0x00007FF616F5ED49]
+	BaseThreadInitThunk [0x00007FF945C97374+20]
+	RtlUserThreadStart [0x00007FF945F7CC91+33]
+
+[32m[2025-01-03 16:27:31,348] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\输入谷歌验证码_2025-01-03-16-27-31.png[0m
+[32m[2025-01-03 16:29:36,619] [INFO] [handle_request.py-12 line] ：请求的URL:http://me-test-gateway.xd.local/admin/captchaImage[0m
+[32m[2025-01-03 16:29:36,620] [INFO] [handle_request.py-14 line] ：请求数据:None[0m
+[32m[2025-01-03 16:29:36,620] [INFO] [handle_request.py-16 line] ：请求头:{'Accept': 'application/json, text/plain, */*', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Cache-Control': 'no-cache', 'Connection': 'keep-alive', 'Offset': '-36000', 'Origin': 'http://me-test-admin-dev.xd.local', 'Pragma': 'no-cache', 'Referer': 'http://me-test-admin-dev.xd.local/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'language': 'zh_CN', 'way': 'WEB'}[0m
+[32m[2025-01-03 16:29:36,639] [INFO] [handle_request.py-22 line] ：响应数据为：{'msg': '操作成功', 'img': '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', 'code': 200, 'uuid': '89561ac5c19b4971a026cb1d21a29eb1'}[0m
+[32m[2025-01-03 16:29:40,794] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 16:29:40,802] [INFO] [basepage.py-62 line] ：等待耗时为：0.00797891616821289[0m
+[32m[2025-01-03 16:29:40,802] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 16:29:40,811] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 16:29:40,880] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 16:29:40,887] [INFO] [basepage.py-62 line] ：等待耗时为：0.00698089599609375[0m
+[32m[2025-01-03 16:29:40,887] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 16:29:40,891] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 16:29:45,951] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 16:29:45,966] [INFO] [basepage.py-62 line] ：等待耗时为：0.014910221099853516[0m
+[32m[2025-01-03 16:29:45,966] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 16:29:45,974] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：7[0m
+[32m[2025-01-03 16:29:46,014] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 16:29:46,022] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981372833251953[0m
+[32m[2025-01-03 16:29:46,022] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 16:29:46,026] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 16:29:46,061] [INFO] [basepage.py-50 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 存在。[0m
+[32m[2025-01-03 16:29:46,070] [INFO] [basepage.py-62 line] ：等待耗时为：0.008976459503173828[0m
+[32m[2025-01-03 16:29:46,070] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 16:29:46,078] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[31m[2025-01-03 16:29:46,091] [ERROR] [basepage.py-113 line] ：元素输入文本失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 110, in input_text
+    ele.clear()
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in clear
+    self._execute(Command.CLEAR_ELEMENT)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 395, in _execute
+    return self._parent.execute(command, params)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x00007FF616FFFB05+28789]
+	(No symbol) [0x00007FF616F686E0]
+	(No symbol) [0x00007FF616E05759]
+	(No symbol) [0x00007FF616E4EBD5]
+	(No symbol) [0x00007FF616E7F43A]
+	(No symbol) [0x00007FF616E4C5B6]
+	(No symbol) [0x00007FF616E7F650]
+	(No symbol) [0x00007FF616E9F654]
+	(No symbol) [0x00007FF616E7F1E3]
+	(No symbol) [0x00007FF616E4A938]
+	(No symbol) [0x00007FF616E4BAA1]
+	GetHandleVerifier [0x00007FF61733933D+3410093]
+	GetHandleVerifier [0x00007FF61734E7DD+3497293]
+	GetHandleVerifier [0x00007FF617342A73+3448803]
+	GetHandleVerifier [0x00007FF6170C7BBB+848171]
+	(No symbol) [0x00007FF616F73C3F]
+	(No symbol) [0x00007FF616F6F6E4]
+	(No symbol) [0x00007FF616F6F87D]
+	(No symbol) [0x00007FF616F5ED49]
+	BaseThreadInitThunk [0x00007FF945C97374+20]
+	RtlUserThreadStart [0x00007FF945F7CC91+33]
+
+[32m[2025-01-03 16:29:46,198] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\输入谷歌验证码_2025-01-03-16-29-46.png[0m
+[32m[2025-01-03 16:30:25,673] [INFO] [handle_request.py-12 line] ：请求的URL:http://me-test-gateway.xd.local/admin/captchaImage[0m
+[32m[2025-01-03 16:30:25,674] [INFO] [handle_request.py-14 line] ：请求数据:None[0m
+[32m[2025-01-03 16:30:25,674] [INFO] [handle_request.py-16 line] ：请求头:{'Accept': 'application/json, text/plain, */*', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Cache-Control': 'no-cache', 'Connection': 'keep-alive', 'Offset': '-36000', 'Origin': 'http://me-test-admin-dev.xd.local', 'Pragma': 'no-cache', 'Referer': 'http://me-test-admin-dev.xd.local/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'language': 'zh_CN', 'way': 'WEB'}[0m
+[32m[2025-01-03 16:30:25,698] [INFO] [handle_request.py-22 line] ：响应数据为：{'msg': '操作成功', 'img': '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', 'code': 200, 'uuid': '5400e98a9e5e453db17449051d8b394c'}[0m
+[32m[2025-01-03 16:30:29,464] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 16:30:29,482] [INFO] [basepage.py-62 line] ：等待耗时为：0.017952442169189453[0m
+[32m[2025-01-03 16:30:29,482] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 16:30:29,492] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 16:30:29,551] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 16:30:29,559] [INFO] [basepage.py-62 line] ：等待耗时为：0.007979393005371094[0m
+[32m[2025-01-03 16:30:29,559] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 16:30:29,564] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 16:30:34,624] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 16:30:34,633] [INFO] [basepage.py-62 line] ：等待耗时为：0.008889913558959961[0m
+[32m[2025-01-03 16:30:34,633] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 16:30:34,638] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：1[0m
+[32m[2025-01-03 16:30:34,673] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 16:30:34,680] [INFO] [basepage.py-62 line] ：等待耗时为：0.0069806575775146484[0m
+[32m[2025-01-03 16:30:34,680] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 16:30:34,685] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 16:30:34,719] [INFO] [basepage.py-50 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 存在。[0m
+[32m[2025-01-03 16:30:34,727] [INFO] [basepage.py-62 line] ：等待耗时为：0.0069811344146728516[0m
+[32m[2025-01-03 16:30:34,727] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 16:30:34,735] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[31m[2025-01-03 16:30:34,748] [ERROR] [basepage.py-113 line] ：元素输入文本失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 110, in input_text
+    ele.clear()
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in clear
+    self._execute(Command.CLEAR_ELEMENT)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 395, in _execute
+    return self._parent.execute(command, params)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x00007FF616FFFB05+28789]
+	(No symbol) [0x00007FF616F686E0]
+	(No symbol) [0x00007FF616E05759]
+	(No symbol) [0x00007FF616E4EBD5]
+	(No symbol) [0x00007FF616E7F43A]
+	(No symbol) [0x00007FF616E4C5B6]
+	(No symbol) [0x00007FF616E7F650]
+	(No symbol) [0x00007FF616E9F654]
+	(No symbol) [0x00007FF616E7F1E3]
+	(No symbol) [0x00007FF616E4A938]
+	(No symbol) [0x00007FF616E4BAA1]
+	GetHandleVerifier [0x00007FF61733933D+3410093]
+	GetHandleVerifier [0x00007FF61734E7DD+3497293]
+	GetHandleVerifier [0x00007FF617342A73+3448803]
+	GetHandleVerifier [0x00007FF6170C7BBB+848171]
+	(No symbol) [0x00007FF616F73C3F]
+	(No symbol) [0x00007FF616F6F6E4]
+	(No symbol) [0x00007FF616F6F87D]
+	(No symbol) [0x00007FF616F5ED49]
+	BaseThreadInitThunk [0x00007FF945C97374+20]
+	RtlUserThreadStart [0x00007FF945F7CC91+33]
+
+[32m[2025-01-03 16:30:34,857] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\输入谷歌验证码_2025-01-03-16-30-34.png[0m
+[32m[2025-01-03 16:36:32,642] [INFO] [handle_request.py-12 line] ：请求的URL:http://me-test-gateway.xd.local/admin/captchaImage[0m
+[32m[2025-01-03 16:36:32,642] [INFO] [handle_request.py-14 line] ：请求数据:None[0m
+[32m[2025-01-03 16:36:32,642] [INFO] [handle_request.py-16 line] ：请求头:{'Accept': 'application/json, text/plain, */*', 'Accept-Language': 'zh-CN,zh;q=0.9', 'Cache-Control': 'no-cache', 'Connection': 'keep-alive', 'Offset': '-36000', 'Origin': 'http://me-test-admin-dev.xd.local', 'Pragma': 'no-cache', 'Referer': 'http://me-test-admin-dev.xd.local/', 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36', 'language': 'zh_CN', 'way': 'WEB'}[0m
+[32m[2025-01-03 16:36:32,658] [INFO] [handle_request.py-22 line] ：响应数据为：{'msg': '操作成功', 'img': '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', 'code': 200, 'uuid': 'aaa760fbd4744d6ea06fb7df06657ceb'}[0m
+[32m[2025-01-03 16:36:33,926] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 16:36:33,938] [INFO] [basepage.py-62 line] ：等待耗时为：0.011968374252319336[0m
+[32m[2025-01-03 16:36:33,938] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 16:36:33,946] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 16:36:34,011] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 16:36:34,018] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981849670410156[0m
+[32m[2025-01-03 16:36:34,018] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 16:36:34,022] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 16:36:39,066] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 16:36:39,097] [INFO] [basepage.py-62 line] ：等待耗时为：0.029885292053222656[0m
+[32m[2025-01-03 16:36:39,097] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 16:36:39,104] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：1[0m
+[32m[2025-01-03 16:36:39,141] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 16:36:39,148] [INFO] [basepage.py-62 line] ：等待耗时为：0.0069806575775146484[0m
+[32m[2025-01-03 16:36:39,148] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 16:36:39,152] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 16:36:39,185] [INFO] [basepage.py-50 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 存在。[0m
+[32m[2025-01-03 16:36:39,193] [INFO] [basepage.py-62 line] ：等待耗时为：0.007978677749633789[0m
+[32m[2025-01-03 16:36:39,193] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 16:36:39,200] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[31m[2025-01-03 16:36:39,212] [ERROR] [basepage.py-113 line] ：元素输入文本失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 110, in input_text
+    ele.clear()
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in clear
+    self._execute(Command.CLEAR_ELEMENT)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 395, in _execute
+    return self._parent.execute(command, params)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x00007FF616FFFB05+28789]
+	(No symbol) [0x00007FF616F686E0]
+	(No symbol) [0x00007FF616E05759]
+	(No symbol) [0x00007FF616E4EBD5]
+	(No symbol) [0x00007FF616E7F43A]
+	(No symbol) [0x00007FF616E4C5B6]
+	(No symbol) [0x00007FF616E7F650]
+	(No symbol) [0x00007FF616E9F654]
+	(No symbol) [0x00007FF616E7F1E3]
+	(No symbol) [0x00007FF616E4A938]
+	(No symbol) [0x00007FF616E4BAA1]
+	GetHandleVerifier [0x00007FF61733933D+3410093]
+	GetHandleVerifier [0x00007FF61734E7DD+3497293]
+	GetHandleVerifier [0x00007FF617342A73+3448803]
+	GetHandleVerifier [0x00007FF6170C7BBB+848171]
+	(No symbol) [0x00007FF616F73C3F]
+	(No symbol) [0x00007FF616F6F6E4]
+	(No symbol) [0x00007FF616F6F87D]
+	(No symbol) [0x00007FF616F5ED49]
+	BaseThreadInitThunk [0x00007FF945C97374+20]
+	RtlUserThreadStart [0x00007FF945F7CC91+33]
+
+[32m[2025-01-03 16:36:39,332] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\输入谷歌验证码_2025-01-03-16-36-39.png[0m
+[32m[2025-01-03 17:23:39,684] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 17:23:39,705] [INFO] [basepage.py-62 line] ：等待耗时为：0.02094411849975586[0m
+[32m[2025-01-03 17:23:39,706] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 17:23:39,713] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//input[@placeholder='验证码']") 的 src 属性值。[0m
+[32m[2025-01-03 17:23:39,764] [INFO] [basepage.py-149 line] ：属性值为：[0m
+[32m[2025-01-03 17:23:42,517] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 17:23:42,539] [INFO] [basepage.py-62 line] ：等待耗时为：0.019917011260986328[0m
+[32m[2025-01-03 17:23:42,540] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 17:23:42,549] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 17:23:42,611] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 17:23:42,618] [INFO] [basepage.py-62 line] ：等待耗时为：0.005983114242553711[0m
+[32m[2025-01-03 17:23:42,618] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 17:23:42,622] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 17:23:42,667] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 17:23:42,672] [INFO] [basepage.py-62 line] ：等待耗时为：0.004985809326171875[0m
+[32m[2025-01-03 17:23:42,672] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 17:23:42,675] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：IllegalArgumentException: 图片不能为空[0m
+[32m[2025-01-03 17:23:42,750] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 17:23:42,757] [INFO] [basepage.py-62 line] ：等待耗时为：0.006979703903198242[0m
+[32m[2025-01-03 17:23:42,757] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:23:42,761] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:23:42,795] [INFO] [basepage.py-50 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 存在。[0m
+[32m[2025-01-03 17:23:42,803] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981372833251953[0m
+[32m[2025-01-03 17:23:42,803] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 17:23:42,806] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[31m[2025-01-03 17:23:42,818] [ERROR] [basepage.py-113 line] ：元素输入文本失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 110, in input_text
+    ele.clear()
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in clear
+    self._execute(Command.CLEAR_ELEMENT)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 395, in _execute
+    return self._parent.execute(command, params)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x00007FF616FFFB05+28789]
+	(No symbol) [0x00007FF616F686E0]
+	(No symbol) [0x00007FF616E05759]
+	(No symbol) [0x00007FF616E4EBD5]
+	(No symbol) [0x00007FF616E7F43A]
+	(No symbol) [0x00007FF616E4C5B6]
+	(No symbol) [0x00007FF616E7F650]
+	(No symbol) [0x00007FF616E9F654]
+	(No symbol) [0x00007FF616E7F1E3]
+	(No symbol) [0x00007FF616E4A938]
+	(No symbol) [0x00007FF616E4BAA1]
+	GetHandleVerifier [0x00007FF61733933D+3410093]
+	GetHandleVerifier [0x00007FF61734E7DD+3497293]
+	GetHandleVerifier [0x00007FF617342A73+3448803]
+	GetHandleVerifier [0x00007FF6170C7BBB+848171]
+	(No symbol) [0x00007FF616F73C3F]
+	(No symbol) [0x00007FF616F6F6E4]
+	(No symbol) [0x00007FF616F6F87D]
+	(No symbol) [0x00007FF616F5ED49]
+	BaseThreadInitThunk [0x00007FF945C97374+20]
+	RtlUserThreadStart [0x00007FF945F7CC91+33]
+
+[32m[2025-01-03 17:23:42,970] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\输入谷歌验证码_2025-01-03-17-23-42.png[0m
+[32m[2025-01-03 17:26:03,886] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 17:26:03,895] [INFO] [basepage.py-62 line] ：等待耗时为：0.008975744247436523[0m
+[32m[2025-01-03 17:26:03,895] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 17:26:03,901] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//input[@placeholder='验证码']") 的 src 属性值。[0m
+[32m[2025-01-03 17:26:03,912] [INFO] [basepage.py-149 line] ：属性值为：[0m
+[32m[2025-01-03 17:26:05,049] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 17:26:05,061] [INFO] [basepage.py-62 line] ：等待耗时为：0.008975744247436523[0m
+[32m[2025-01-03 17:26:05,062] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 17:26:05,067] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 17:26:05,130] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 17:26:05,137] [INFO] [basepage.py-62 line] ：等待耗时为：0.00698089599609375[0m
+[32m[2025-01-03 17:26:05,137] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 17:26:05,141] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 17:26:05,186] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 17:26:05,191] [INFO] [basepage.py-62 line] ：等待耗时为：0.004986286163330078[0m
+[32m[2025-01-03 17:26:05,191] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 17:26:05,195] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：IllegalArgumentException: 图片不能为空[0m
+[32m[2025-01-03 17:26:05,270] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 17:26:05,277] [INFO] [basepage.py-62 line] ：等待耗时为：0.006979942321777344[0m
+[32m[2025-01-03 17:26:05,278] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:26:05,281] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:26:05,316] [INFO] [basepage.py-50 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 存在。[0m
+[32m[2025-01-03 17:26:05,324] [INFO] [basepage.py-62 line] ：等待耗时为：0.007978200912475586[0m
+[32m[2025-01-03 17:26:05,324] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 17:26:05,327] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[31m[2025-01-03 17:26:05,342] [ERROR] [basepage.py-113 line] ：元素输入文本失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 110, in input_text
+    ele.clear()
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in clear
+    self._execute(Command.CLEAR_ELEMENT)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 395, in _execute
+    return self._parent.execute(command, params)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x00007FF616FFFB05+28789]
+	(No symbol) [0x00007FF616F686E0]
+	(No symbol) [0x00007FF616E05759]
+	(No symbol) [0x00007FF616E4EBD5]
+	(No symbol) [0x00007FF616E7F43A]
+	(No symbol) [0x00007FF616E4C5B6]
+	(No symbol) [0x00007FF616E7F650]
+	(No symbol) [0x00007FF616E9F654]
+	(No symbol) [0x00007FF616E7F1E3]
+	(No symbol) [0x00007FF616E4A938]
+	(No symbol) [0x00007FF616E4BAA1]
+	GetHandleVerifier [0x00007FF61733933D+3410093]
+	GetHandleVerifier [0x00007FF61734E7DD+3497293]
+	GetHandleVerifier [0x00007FF617342A73+3448803]
+	GetHandleVerifier [0x00007FF6170C7BBB+848171]
+	(No symbol) [0x00007FF616F73C3F]
+	(No symbol) [0x00007FF616F6F6E4]
+	(No symbol) [0x00007FF616F6F87D]
+	(No symbol) [0x00007FF616F5ED49]
+	BaseThreadInitThunk [0x00007FF945C97374+20]
+	RtlUserThreadStart [0x00007FF945F7CC91+33]
+
+[32m[2025-01-03 17:26:05,460] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\输入谷歌验证码_2025-01-03-17-26-05.png[0m
+[32m[2025-01-03 17:27:26,346] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 存在。[0m
+[32m[2025-01-03 17:27:26,354] [INFO] [basepage.py-62 line] ：等待耗时为：0.007979869842529297[0m
+[32m[2025-01-03 17:27:26,354] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 17:27:26,358] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 17:27:26,366] [INFO] [basepage.py-149 line] ：属性值为：[0m
+[32m[2025-01-03 17:27:27,500] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 17:27:27,543] [INFO] [basepage.py-62 line] ：等待耗时为：0.03892397880554199[0m
+[32m[2025-01-03 17:27:27,544] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 17:27:27,569] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 17:27:27,645] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 17:27:27,652] [INFO] [basepage.py-62 line] ：等待耗时为：0.005983829498291016[0m
+[32m[2025-01-03 17:27:27,653] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 17:27:27,656] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 17:27:27,702] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 17:27:27,709] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981611251831055[0m
+[32m[2025-01-03 17:27:27,709] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 17:27:27,713] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：IllegalArgumentException: 图片不能为空[0m
+[32m[2025-01-03 17:27:27,788] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 17:27:27,795] [INFO] [basepage.py-62 line] ：等待耗时为：0.00598454475402832[0m
+[32m[2025-01-03 17:27:27,795] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:27:27,799] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:27:27,833] [INFO] [basepage.py-50 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 存在。[0m
+[32m[2025-01-03 17:27:27,840] [INFO] [basepage.py-62 line] ：等待耗时为：0.006982088088989258[0m
+[32m[2025-01-03 17:27:27,841] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 17:27:27,847] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[31m[2025-01-03 17:27:27,861] [ERROR] [basepage.py-113 line] ：元素输入文本失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 110, in input_text
+    ele.clear()
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in clear
+    self._execute(Command.CLEAR_ELEMENT)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 395, in _execute
+    return self._parent.execute(command, params)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x00007FF616FFFB05+28789]
+	(No symbol) [0x00007FF616F686E0]
+	(No symbol) [0x00007FF616E05759]
+	(No symbol) [0x00007FF616E4EBD5]
+	(No symbol) [0x00007FF616E7F43A]
+	(No symbol) [0x00007FF616E4C5B6]
+	(No symbol) [0x00007FF616E7F650]
+	(No symbol) [0x00007FF616E9F654]
+	(No symbol) [0x00007FF616E7F1E3]
+	(No symbol) [0x00007FF616E4A938]
+	(No symbol) [0x00007FF616E4BAA1]
+	GetHandleVerifier [0x00007FF61733933D+3410093]
+	GetHandleVerifier [0x00007FF61734E7DD+3497293]
+	GetHandleVerifier [0x00007FF617342A73+3448803]
+	GetHandleVerifier [0x00007FF6170C7BBB+848171]
+	(No symbol) [0x00007FF616F73C3F]
+	(No symbol) [0x00007FF616F6F6E4]
+	(No symbol) [0x00007FF616F6F87D]
+	(No symbol) [0x00007FF616F5ED49]
+	BaseThreadInitThunk [0x00007FF945C97374+20]
+	RtlUserThreadStart [0x00007FF945F7CC91+33]
+
+[32m[2025-01-03 17:27:27,989] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\输入谷歌验证码_2025-01-03-17-27-27.png[0m
+[32m[2025-01-03 17:28:55,692] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 存在。[0m
+[32m[2025-01-03 17:28:55,704] [INFO] [basepage.py-62 line] ：等待耗时为：0.009973287582397461[0m
+[32m[2025-01-03 17:28:55,704] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 17:28:55,717] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 17:28:55,723] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 17:30:57,102] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 存在。[0m
+[32m[2025-01-03 17:30:57,121] [INFO] [basepage.py-62 line] ：等待耗时为：0.017953872680664062[0m
+[32m[2025-01-03 17:30:57,122] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 17:30:57,132] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 17:30:57,138] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 17:33:22,140] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 存在。[0m
+[32m[2025-01-03 17:33:22,149] [INFO] [basepage.py-62 line] ：等待耗时为：0.008975744247436523[0m
+[32m[2025-01-03 17:33:22,149] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 17:33:22,165] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 17:33:22,170] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 17:37:54,224] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 存在。[0m
+[32m[2025-01-03 17:37:54,236] [INFO] [basepage.py-62 line] ：等待耗时为：0.011967897415161133[0m
+[32m[2025-01-03 17:37:54,236] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 17:37:54,242] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 17:37:54,249] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 17:38:55,496] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[31m[2025-01-03 17:38:55,497] [ERROR] [basepage.py-56 line] ：等待元素存在失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 53, in wait_page_contains_element
+    WebDriverWait(self.driver, timeout,poll_frequency).until(EC.presence_of_element_located(locator))
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\support\wait.py", line 96, in until
+    value = method(self._driver)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 84, in _predicate
+    return driver.find_element(*locator)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 770, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x00007FF616FFFB05+28789]
+	(No symbol) [0x00007FF616F686E0]
+	(No symbol) [0x00007FF616E0592A]
+	(No symbol) [0x00007FF616DDF505]
+	(No symbol) [0x00007FF616E86477]
+	(No symbol) [0x00007FF616E9EF42]
+	(No symbol) [0x00007FF616E7F1E3]
+	(No symbol) [0x00007FF616E4A938]
+	(No symbol) [0x00007FF616E4BAA1]
+	GetHandleVerifier [0x00007FF61733933D+3410093]
+	GetHandleVerifier [0x00007FF61734E7DD+3497293]
+	GetHandleVerifier [0x00007FF617342A73+3448803]
+	GetHandleVerifier [0x00007FF6170C7BBB+848171]
+	(No symbol) [0x00007FF616F73C3F]
+	(No symbol) [0x00007FF616F6F6E4]
+	(No symbol) [0x00007FF616F6F87D]
+	(No symbol) [0x00007FF616F5ED49]
+	BaseThreadInitThunk [0x00007FF945C97374+20]
+	RtlUserThreadStart [0x00007FF945F7CC91+33]
+
+[32m[2025-01-03 17:39:28,822] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 存在。[0m
+[32m[2025-01-03 17:39:28,833] [INFO] [basepage.py-62 line] ：等待耗时为：0.011967658996582031[0m
+[32m[2025-01-03 17:39:28,834] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 17:39:28,840] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 17:39:28,850] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 17:39:30,948] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 17:39:30,961] [INFO] [basepage.py-62 line] ：等待耗时为：0.011964797973632812[0m
+[32m[2025-01-03 17:39:30,962] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 17:39:30,968] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 17:39:31,035] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 17:39:31,043] [INFO] [basepage.py-62 line] ：等待耗时为：0.007973432540893555[0m
+[32m[2025-01-03 17:39:31,043] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 17:39:31,047] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 17:39:31,097] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 17:39:31,105] [INFO] [basepage.py-62 line] ：等待耗时为：0.007977962493896484[0m
+[32m[2025-01-03 17:39:31,106] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 17:39:31,110] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：10[0m
+[32m[2025-01-03 17:39:31,151] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 17:39:31,159] [INFO] [basepage.py-62 line] ：等待耗时为：0.00698089599609375[0m
+[32m[2025-01-03 17:39:31,159] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:39:31,163] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:39:31,198] [INFO] [basepage.py-50 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 存在。[0m
+[32m[2025-01-03 17:39:31,205] [INFO] [basepage.py-62 line] ：等待耗时为：0.0069811344146728516[0m
+[32m[2025-01-03 17:39:31,205] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 17:39:31,211] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[31m[2025-01-03 17:39:31,220] [ERROR] [basepage.py-113 line] ：元素输入文本失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 110, in input_text
+    ele.clear()
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in clear
+    self._execute(Command.CLEAR_ELEMENT)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 395, in _execute
+    return self._parent.execute(command, params)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x00007FF616FFFB05+28789]
+	(No symbol) [0x00007FF616F686E0]
+	(No symbol) [0x00007FF616E05759]
+	(No symbol) [0x00007FF616E4EBD5]
+	(No symbol) [0x00007FF616E7F43A]
+	(No symbol) [0x00007FF616E4C5B6]
+	(No symbol) [0x00007FF616E7F650]
+	(No symbol) [0x00007FF616E9F654]
+	(No symbol) [0x00007FF616E7F1E3]
+	(No symbol) [0x00007FF616E4A938]
+	(No symbol) [0x00007FF616E4BAA1]
+	GetHandleVerifier [0x00007FF61733933D+3410093]
+	GetHandleVerifier [0x00007FF61734E7DD+3497293]
+	GetHandleVerifier [0x00007FF617342A73+3448803]
+	GetHandleVerifier [0x00007FF6170C7BBB+848171]
+	(No symbol) [0x00007FF616F73C3F]
+	(No symbol) [0x00007FF616F6F6E4]
+	(No symbol) [0x00007FF616F6F87D]
+	(No symbol) [0x00007FF616F5ED49]
+	BaseThreadInitThunk [0x00007FF945C97374+20]
+	RtlUserThreadStart [0x00007FF945F7CC91+33]
+
+[32m[2025-01-03 17:39:31,352] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\输入谷歌验证码_2025-01-03-17-39-31.png[0m
+[32m[2025-01-03 17:40:22,031] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 存在。[0m
+[32m[2025-01-03 17:40:22,039] [INFO] [basepage.py-62 line] ：等待耗时为：0.007979631423950195[0m
+[32m[2025-01-03 17:40:22,039] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 17:40:22,047] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 17:40:22,052] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 17:40:24,320] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 17:40:24,330] [INFO] [basepage.py-62 line] ：等待耗时为：0.008975744247436523[0m
+[32m[2025-01-03 17:40:24,330] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 17:40:24,337] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 17:40:24,412] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 17:40:24,419] [INFO] [basepage.py-62 line] ：等待耗时为：0.005982875823974609[0m
+[32m[2025-01-03 17:40:24,420] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 17:40:24,423] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 17:40:24,469] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 17:40:24,476] [INFO] [basepage.py-62 line] ：等待耗时为：0.007008790969848633[0m
+[32m[2025-01-03 17:40:24,476] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 17:40:24,480] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：32[0m
+[32m[2025-01-03 17:40:29,524] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 17:40:29,534] [INFO] [basepage.py-62 line] ：等待耗时为：0.009935140609741211[0m
+[32m[2025-01-03 17:40:29,534] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:40:29,539] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:40:29,577] [INFO] [basepage.py-50 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 存在。[0m
+[32m[2025-01-03 17:40:29,586] [INFO] [basepage.py-62 line] ：等待耗时为：0.00897216796875[0m
+[32m[2025-01-03 17:40:29,586] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 17:40:29,590] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[31m[2025-01-03 17:40:29,600] [ERROR] [basepage.py-113 line] ：元素输入文本失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 110, in input_text
+    ele.clear()
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in clear
+    self._execute(Command.CLEAR_ELEMENT)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 395, in _execute
+    return self._parent.execute(command, params)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x00007FF616FFFB05+28789]
+	(No symbol) [0x00007FF616F686E0]
+	(No symbol) [0x00007FF616E05759]
+	(No symbol) [0x00007FF616E4EBD5]
+	(No symbol) [0x00007FF616E7F43A]
+	(No symbol) [0x00007FF616E4C5B6]
+	(No symbol) [0x00007FF616E7F650]
+	(No symbol) [0x00007FF616E9F654]
+	(No symbol) [0x00007FF616E7F1E3]
+	(No symbol) [0x00007FF616E4A938]
+	(No symbol) [0x00007FF616E4BAA1]
+	GetHandleVerifier [0x00007FF61733933D+3410093]
+	GetHandleVerifier [0x00007FF61734E7DD+3497293]
+	GetHandleVerifier [0x00007FF617342A73+3448803]
+	GetHandleVerifier [0x00007FF6170C7BBB+848171]
+	(No symbol) [0x00007FF616F73C3F]
+	(No symbol) [0x00007FF616F6F6E4]
+	(No symbol) [0x00007FF616F6F87D]
+	(No symbol) [0x00007FF616F5ED49]
+	BaseThreadInitThunk [0x00007FF945C97374+20]
+	RtlUserThreadStart [0x00007FF945F7CC91+33]
+
+[32m[2025-01-03 17:40:29,758] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\输入谷歌验证码_2025-01-03-17-40-29.png[0m
+[32m[2025-01-03 17:41:50,410] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 存在。[0m
+[32m[2025-01-03 17:41:50,422] [INFO] [basepage.py-62 line] ：等待耗时为：0.011967897415161133[0m
+[32m[2025-01-03 17:41:50,422] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 17:41:50,426] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 17:41:50,434] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 17:41:54,566] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 17:41:54,579] [INFO] [basepage.py-62 line] ：等待耗时为：0.013954877853393555[0m
+[32m[2025-01-03 17:41:54,579] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 17:41:54,586] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 17:41:54,648] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 17:41:54,655] [INFO] [basepage.py-62 line] ：等待耗时为：0.005984067916870117[0m
+[32m[2025-01-03 17:41:54,656] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 17:41:54,659] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 17:41:54,705] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 17:41:54,712] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981372833251953[0m
+[32m[2025-01-03 17:41:54,712] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 17:41:54,716] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：1[0m
+[32m[2025-01-03 17:41:59,753] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 17:41:59,775] [INFO] [basepage.py-62 line] ：等待耗时为：0.021901607513427734[0m
+[32m[2025-01-03 17:41:59,775] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:41:59,781] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:41:59,821] [INFO] [basepage.py-50 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 存在。[0m
+[32m[2025-01-03 17:41:59,830] [INFO] [basepage.py-62 line] ：等待耗时为：0.008971929550170898[0m
+[32m[2025-01-03 17:41:59,830] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 17:41:59,834] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[31m[2025-01-03 17:41:59,845] [ERROR] [basepage.py-113 line] ：元素输入文本失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 110, in input_text
+    ele.clear()
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 117, in clear
+    self._execute(Command.CLEAR_ELEMENT)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webelement.py", line 395, in _execute
+    return self._parent.execute(command, params)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.ElementNotInteractableException: Message: element not interactable
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x00007FF616FFFB05+28789]
+	(No symbol) [0x00007FF616F686E0]
+	(No symbol) [0x00007FF616E05759]
+	(No symbol) [0x00007FF616E4EBD5]
+	(No symbol) [0x00007FF616E7F43A]
+	(No symbol) [0x00007FF616E4C5B6]
+	(No symbol) [0x00007FF616E7F650]
+	(No symbol) [0x00007FF616E9F654]
+	(No symbol) [0x00007FF616E7F1E3]
+	(No symbol) [0x00007FF616E4A938]
+	(No symbol) [0x00007FF616E4BAA1]
+	GetHandleVerifier [0x00007FF61733933D+3410093]
+	GetHandleVerifier [0x00007FF61734E7DD+3497293]
+	GetHandleVerifier [0x00007FF617342A73+3448803]
+	GetHandleVerifier [0x00007FF6170C7BBB+848171]
+	(No symbol) [0x00007FF616F73C3F]
+	(No symbol) [0x00007FF616F6F6E4]
+	(No symbol) [0x00007FF616F6F87D]
+	(No symbol) [0x00007FF616F5ED49]
+	BaseThreadInitThunk [0x00007FF945C97374+20]
+	RtlUserThreadStart [0x00007FF945F7CC91+33]
+
+[32m[2025-01-03 17:41:59,954] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\输入谷歌验证码_2025-01-03-17-41-59.png[0m
+[32m[2025-01-03 17:42:50,254] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 存在。[0m
+[32m[2025-01-03 17:42:50,264] [INFO] [basepage.py-62 line] ：等待耗时为：0.009944438934326172[0m
+[32m[2025-01-03 17:42:50,264] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 17:42:50,270] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 17:42:50,285] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,/9j/4AAQSkZJRgABAgAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAA8AKADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDtrW1ga1hZoIySikkoOeKsCztv+feL/vgU2z/484P+ua/yqyKiMY8q0IjGPKtCIWdr/wA+0P8A3wKeLK1/59of+/Yp5IUc1zlv480SXXLrSZbj7PPBIYw02FSQjrhvXORg4ralhp1U3Theyu7LZA1FbnRCytP+fWH/AL9inCxtP+fWD/v2KydY8WaPoVqZr28QHGViQhnf6L/XpV7RNUGsaTbX/ktALhPMWNjkhT0J+owfxoeGkqaquPuvS9h2jexbFhZ/8+sH/fsU4WFn/wA+kH/fsVMKeKy5Y9g5Y9iEafZf8+lv/wB+x/hThp1l/wA+dv8A9+l/wqVnVFyxAHqa5DxJ8S9E8PEwpJ9uu/8AnjbsCF/3m6D9T7Vvh8JUxE/Z0Ycz8kJqCV2daNOsf+fO3/79L/hThptj/wA+Vv8A9+l/wrmvB/jyw8WpIkUbW91EMvAzZ+X1BwM11680q+Fnh6jpVY2kugJRauiuNMsP+fK2/wC/S/4U8aZYf8+Nt/36X/CrAp/SseWPYfLHsVhpen/8+Nt/35X/AAp40rT/APnwtf8Avyv+Fct4v+ImmeEJobaeKW4upU3iKPjC5IySfcH8queF/HuieKo8Wc/l3I+9bTYVx9PUfT9K63l1dUFiHTfI+the5exvjStO/wCfC1/78r/hThpOnf8AQPtf+/K/4VaU5p4rk5Y9h8sexVGk6b/0D7T/AL8r/hVbU9L0+PSL10sbVXWByrCFQQdp5HFawqrq3/IFv/8Ar3k/9BNKUY8r0FKMeV6HJWf/AB5wf9c1/lVkVXs/+POD/rmv8qsinH4UOPwoo6jOYIGb0FfOLqL3VbgzS+W0kjtub+9nPNfRerQmW2YD0rxvV/Cqi6kZEZNzEkj3r38jzGngnUU248ySTSvbzsRVg5WsZul6BZm4V9RvIzED9xGxu+pPSvdfD7J9hhWIAQqgVAvQKBgV8+3uiS2kLSCXeF5Ixg16H8MPEM0ml3emtIvnQDdA0mSMHPX2Bx+dd+bUZ4zC/XY4j2qi7NW5Ur+X3E03yy5bWPTtVvWsdNuZ4wDJHEzqD0JAJFcN8MPEF9rCapdaldvPcPMgG48KuDgKOgHJ6Vi6j8U457KS3uNKmjvVzHJHvGzI4PPUfTFcDos2qxXjW+nX0lnK/wA2BIU3EdBx9e9ThMlqrCVo4hKD0ak7bLfa+m2uwSqLmVtT3Hx7ZTa34ffT4Zli3yKzFs4IBzj+Vebf2Lpug2bySxieQD5pZR09gO1beheM9Rkv4NE8R222eT5YroDG89s44OemR+XesTxLoWo3uq3Ul1d4skf/AEdF9Meg6Y6ZPPFc9CNfC/7JXrezpfFda8y0Xutb3t+thu0veSuzH8DXr2fjWzlg+VHkKMB/dPb+VfRkmrWlhp7Xl7cRwQIMtJI2AK+bdJuR4c1yGS5jDwE/f28geor1XxPbadr/AIctnurgizhYXPmRnqoU9/Tn9K6M/wDZ4jF0qzv7KSSUlrff8elmKldRa6mrb/F/wpNqH2Uz3MaE4FxJCRGf/Zh+IFdst3DcWyzQSpJG67ldGBDD1BHWvnZtT8H3H+hf2escXRZwhU+x3Z3fn+NLF4avwpt9O15006Xkp5jAEH/ZX5W/SufEZbg1ZSc6L/vq6a8rde6Gpy9fQ9F1Wz0+/wBWuNWiEN5MMQb8hxHt6qPQ5JzXmXi4Q6dqkF7pr/ZLrPziA7cHseOhrvPDj6Np2k3Wh6Zf/aLqNTLIzHOGIxnjjAIHA6V47dpdPfvHciTzy+CH65r0OH8PJ4ybdR8kFs9OaLTto+nUmq/d23PpH4a+IrnXfC0E16++4VijMepx3rulrzT4a2bWOkQW46KMk+pPJr0tPuivlcXKnLETlS+Ft29L6G8b2Vx4qrq3/IEv/wDr2k/9BNWxVXV/+QJf/wDXtJ/6Ca5ZfCxS+FnJWf8Ax5Qf9c1/lVkVXsv+PKD/AK5r/KrIoj8KCPwobIgZSDXn/jGWTQp49TSH7RYsRHcxZwUP8Lj+R/CvQyMisDWbR5Y2ULuVhggjgiujD1I06ilOPNHqu6/TyfcbV1oeQ+INe0y+t/K05JXll4IKY2//AF6t+CNKuba6a4bKsy4210UPhmJZyYbSOMseSq112iaAtuASvNepXzOnDDywuDg4wlq23dv9EiFB35pHL6lohuJDObaMy/8APTYN359a4rVNA1CC/ju7SFpJFbLKOvH+cV7/APYIimCorLudCR5dwWuDC4yphqiqR10as9mnun5FSimrHK6RYi9soJZYAy8MFlTlGHsehBrmvEmoa/8A2nPYW2mrtQ/LPtJDKeh54H/669dt9OEcO3FY2paJLOxxmjC4mFCblKmproney/zCUbrc8C1RtQ3hL9CGByDgf04ruvh5cy3ui3unTjzLdThQ3ow5X6f41p6n4MllblMj3FdH4T8OfYECCMKO+B1r18VnsMTgfqzpKLumraJei6GcaVpc1zk73whp4iMK2CKg6Mudw/Hqfxrmm8IahHIYbbUCtsx5BLA/kODX0HJo0MqYKis9vDERk3ba8+hm+MoXUZ3T7+9r31vqW6cX0OB8N+FLTS4C8EbPcsu1pn6kegHQCuP8W2cmkaqlzPbi4tpG4ySpRh2DDpnr+dfQVto8cEWAork/E/hyK/RoZoBLExyVP/1qWHx7WKVfE3nffXW3k+lulrdtgcfdtEvfDjUbXWNAhvLcBTkpJHnJRx1H8j9CK75elcR4M0e30a18i0tUgQnLBRyx9Seprt06CuOu6bqydJNRvpfexSvbUeKq6v8A8gS//wCvaT/0E1bFVdX/AOQJf/8AXtJ/6Cawl8LFL4WclZf8eVv/ANc1/lVkVzMWtXMUSRqkRCKFGQe341J/b91/zzh/75P+NZRrRsjONWNkdKBTXhWQcjNc7/wkN3/zzg/75P8AjS/8JFd/884P++T/AI1Xtoj9tE30sowc7RVpECjgVy//AAkl5/zyg/75P+NL/wAJLef88oP++T/jR7aIe2idYKdtBrkv+Envf+eVv/3y3+NL/wAJRe/88rf/AL5b/Gj20Q9tE64KKXylPUVyP/CVX3/PK3/75b/Gl/4Su+/55W3/AHy3+NHtoh7aJ1bWkb9VFSRWyR9ABXI/8Jbf/wDPG2/75b/Gl/4S/UP+eNt/3y3/AMVR7aIe2idsBTwBXD/8JhqH/PG1/wC+W/8AiqX/AITLUf8Anja/98t/8VR7aIe2idyBUclqkv3lBri/+Ez1H/nja/8AfDf/ABVL/wAJrqX/ADwtP++G/wDiqPbRD20TtobVIvujFWgK4D/hNtS/54Wn/fDf/FUv/Ccan/zwtP8Avhv/AIqj20Q9tE9BFVdX/wCQHqH/AF7Sf+gmuK/4TnU/+eFp/wB8N/8AFVHc+M9RurWa3eG1CSoyMVVsgEY4+aplWjZilVjZn//Z[0m
+[32m[2025-01-03 17:42:51,854] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 17:42:51,869] [INFO] [basepage.py-62 line] ：等待耗时为：0.014958620071411133[0m
+[32m[2025-01-03 17:42:51,869] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 17:42:51,880] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 17:42:51,945] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 17:42:51,952] [INFO] [basepage.py-62 line] ：等待耗时为：0.006979942321777344[0m
+[32m[2025-01-03 17:42:51,952] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 17:42:51,956] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 17:42:52,001] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 17:42:52,008] [INFO] [basepage.py-62 line] ：等待耗时为：0.0069811344146728516[0m
+[32m[2025-01-03 17:42:52,009] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 17:42:52,013] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：8[0m
+[32m[2025-01-03 17:42:57,056] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 17:42:57,081] [INFO] [basepage.py-62 line] ：等待耗时为：0.02493143081665039[0m
+[32m[2025-01-03 17:42:57,081] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:42:57,087] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:43:02,138] [INFO] [basepage.py-50 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 存在。[0m
+[32m[2025-01-03 17:43:02,164] [INFO] [basepage.py-62 line] ：等待耗时为：0.024924278259277344[0m
+[32m[2025-01-03 17:43:02,164] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 17:43:02,171] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[32m[2025-01-03 17:45:16,306] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 存在。[0m
+[32m[2025-01-03 17:45:16,321] [INFO] [basepage.py-62 line] ：等待耗时为：0.014959573745727539[0m
+[32m[2025-01-03 17:45:16,321] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 17:45:16,327] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 17:45:16,332] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 17:45:18,465] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 17:45:18,479] [INFO] [basepage.py-62 line] ：等待耗时为：0.012962579727172852[0m
+[32m[2025-01-03 17:45:18,479] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 17:45:18,486] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 17:45:18,554] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 17:45:18,563] [INFO] [basepage.py-62 line] ：等待耗时为：0.008975744247436523[0m
+[32m[2025-01-03 17:45:18,563] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 17:45:18,567] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 17:45:18,626] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 17:45:18,634] [INFO] [basepage.py-62 line] ：等待耗时为：0.006983280181884766[0m
+[32m[2025-01-03 17:45:18,634] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 17:45:18,639] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：0[0m
+[32m[2025-01-03 17:45:18,677] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 17:45:18,685] [INFO] [basepage.py-62 line] ：等待耗时为：0.007978439331054688[0m
+[32m[2025-01-03 17:45:18,685] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:45:18,690] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:45:23,731] [INFO] [basepage.py-50 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 存在。[0m
+[32m[2025-01-03 17:45:23,762] [INFO] [basepage.py-62 line] ：等待耗时为：0.02991771697998047[0m
+[32m[2025-01-03 17:45:23,762] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 17:45:23,768] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[32m[2025-01-03 17:53:52,345] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 存在。[0m
+[32m[2025-01-03 17:53:52,357] [INFO] [basepage.py-62 line] ：等待耗时为：0.011967897415161133[0m
+[32m[2025-01-03 17:53:52,357] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 17:53:52,362] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 17:53:52,371] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 17:53:53,782] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 17:53:53,797] [INFO] [basepage.py-62 line] ：等待耗时为：0.013959407806396484[0m
+[32m[2025-01-03 17:53:53,797] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 17:53:53,802] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 17:53:53,868] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 17:53:53,875] [INFO] [basepage.py-62 line] ：等待耗时为：0.006980419158935547[0m
+[32m[2025-01-03 17:53:53,875] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 17:53:53,879] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 17:53:53,924] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 17:53:53,931] [INFO] [basepage.py-62 line] ：等待耗时为：0.006979942321777344[0m
+[32m[2025-01-03 17:53:53,931] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 17:53:53,935] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：3[0m
+[32m[2025-01-03 17:53:53,972] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 17:53:53,978] [INFO] [basepage.py-62 line] ：等待耗时为：0.005984067916870117[0m
+[32m[2025-01-03 17:53:53,979] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:53:53,982] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 17:53:54,019] [INFO] [basepage.py-28 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 可见。[0m
+[32m[2025-01-03 17:53:54,545] [INFO] [basepage.py-40 line] ：等待耗时为：0.5261538028717041[0m
+[32m[2025-01-03 17:53:54,545] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 17:53:54,549] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[32m[2025-01-03 18:02:15,813] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 存在。[0m
+[32m[2025-01-03 18:02:15,821] [INFO] [basepage.py-62 line] ：等待耗时为：0.007979154586791992[0m
+[32m[2025-01-03 18:02:15,821] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 18:02:15,827] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 18:02:15,832] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 18:02:19,022] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 18:02:19,031] [INFO] [basepage.py-62 line] ：等待耗时为：0.008993148803710938[0m
+[32m[2025-01-03 18:02:19,032] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 18:02:19,037] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 18:02:19,101] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 18:02:19,108] [INFO] [basepage.py-62 line] ：等待耗时为：0.0069806575775146484[0m
+[32m[2025-01-03 18:02:19,108] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 18:02:19,112] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 18:02:19,158] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 18:02:19,165] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981611251831055[0m
+[32m[2025-01-03 18:02:19,165] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 18:02:19,169] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：0[0m
+[32m[2025-01-03 18:02:19,205] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 18:02:19,213] [INFO] [basepage.py-62 line] ：等待耗时为：0.007979393005371094[0m
+[32m[2025-01-03 18:02:19,213] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:02:19,216] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:02:19,251] [INFO] [basepage.py-28 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 可见。[0m
+[32m[2025-01-03 18:02:19,808] [INFO] [basepage.py-40 line] ：等待耗时为：0.5561666488647461[0m
+[32m[2025-01-03 18:02:19,808] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 18:02:19,813] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[32m[2025-01-03 18:05:25,635] [INFO] [basepage.py-50 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 存在。[0m
+[32m[2025-01-03 18:05:25,646] [INFO] [basepage.py-62 line] ：等待耗时为：0.010970354080200195[0m
+[32m[2025-01-03 18:05:25,646] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 18:05:25,651] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 18:05:25,660] [INFO] [basepage.py-149 line] ：属性值为：[0m
+[32m[2025-01-03 18:05:27,995] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 18:05:28,006] [INFO] [basepage.py-62 line] ：等待耗时为：0.00997304916381836[0m
+[32m[2025-01-03 18:05:28,006] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 18:05:28,010] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 18:05:28,071] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 18:05:28,078] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981611251831055[0m
+[32m[2025-01-03 18:05:28,078] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 18:05:28,081] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 18:05:28,127] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 18:05:28,134] [INFO] [basepage.py-62 line] ：等待耗时为：0.0069806575775146484[0m
+[32m[2025-01-03 18:05:28,134] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 18:05:28,138] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：IllegalArgumentException: 图片不能为空[0m
+[32m[2025-01-03 18:05:28,213] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 18:05:28,220] [INFO] [basepage.py-62 line] ：等待耗时为：0.006980419158935547[0m
+[32m[2025-01-03 18:05:28,221] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:05:28,224] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:05:28,258] [INFO] [basepage.py-28 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 可见。[0m
+[31m[2025-01-03 18:05:33,974] [ERROR] [basepage.py-34 line] ：等待元素可见失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 31, in wait_ele_visible
+    WebDriverWait(self.driver, timeout,poll_frequency).until(EC.visibility_of_element_located(locator))
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\support\wait.py", line 96, in until
+    value = method(self._driver)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 156, in _predicate
+    return _element_if_visible(driver.find_element(*locator))
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 770, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 384, in execute
+    self.error_handler.check_response(response)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchWindowException: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=131.0.6778.205)
+Stacktrace:
+	GetHandleVerifier [0x00007FF616FFFB05+28789]
+	(No symbol) [0x00007FF616F686E0]
+	(No symbol) [0x00007FF616E0592A]
+	(No symbol) [0x00007FF616DDF505]
+	(No symbol) [0x00007FF616E86477]
+	(No symbol) [0x00007FF616E9EF42]
+	(No symbol) [0x00007FF616E7F1E3]
+	(No symbol) [0x00007FF616E4A938]
+	(No symbol) [0x00007FF616E4BAA1]
+	GetHandleVerifier [0x00007FF61733933D+3410093]
+	GetHandleVerifier [0x00007FF61734E7DD+3497293]
+	GetHandleVerifier [0x00007FF617342A73+3448803]
+	GetHandleVerifier [0x00007FF6170C7BBB+848171]
+	(No symbol) [0x00007FF616F73C3F]
+	(No symbol) [0x00007FF616F6F6E4]
+	(No symbol) [0x00007FF616F6F87D]
+	(No symbol) [0x00007FF616F5ED49]
+	BaseThreadInitThunk [0x00007FF945C97374+20]
+	RtlUserThreadStart [0x00007FF945F7CC91+33]
+
+[32m[2025-01-03 18:06:42,863] [INFO] [basepage.py-28 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 可见。[0m
+[32m[2025-01-03 18:06:42,879] [INFO] [basepage.py-40 line] ：等待耗时为：0.01595759391784668[0m
+[32m[2025-01-03 18:06:42,879] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 18:06:42,883] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 18:06:42,891] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 18:06:47,052] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 18:06:47,065] [INFO] [basepage.py-62 line] ：等待耗时为：0.01259613037109375[0m
+[32m[2025-01-03 18:06:47,066] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 18:06:47,071] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 18:06:47,134] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 18:06:47,141] [INFO] [basepage.py-62 line] ：等待耗时为：0.0069768428802490234[0m
+[32m[2025-01-03 18:06:47,141] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 18:06:47,145] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 18:06:47,189] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 18:06:47,196] [INFO] [basepage.py-62 line] ：等待耗时为：0.006980419158935547[0m
+[32m[2025-01-03 18:06:47,196] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 18:06:47,200] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：16[0m
+[32m[2025-01-03 18:06:47,236] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 18:06:47,243] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981849670410156[0m
+[32m[2025-01-03 18:06:47,243] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:06:47,247] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:06:47,280] [INFO] [basepage.py-28 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 可见。[0m
+[32m[2025-01-03 18:06:47,833] [INFO] [basepage.py-40 line] ：等待耗时为：0.5517845153808594[0m
+[32m[2025-01-03 18:06:47,833] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 18:06:47,837] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[32m[2025-01-03 18:06:47,882] [INFO] [basepage.py-50 line] ：在 查找首页元素 行为，等待元素：//span[text()='首页'] 存在。[0m
+[31m[2025-01-03 18:06:47,883] [ERROR] [basepage.py-56 line] ：等待元素存在失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 53, in wait_page_contains_element
+    WebDriverWait(self.driver, timeout,poll_frequency).until(EC.presence_of_element_located(locator))
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\support\wait.py", line 96, in until
+    value = method(self._driver)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 84, in _predicate
+    return driver.find_element(*locator)
+TypeError: find_element() takes from 1 to 3 positional arguments but 20 were given
+[32m[2025-01-03 18:06:47,974] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\查找首页元素_2025-01-03-18-06-47.png[0m
+[32m[2025-01-03 18:11:41,626] [INFO] [basepage.py-28 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 可见。[0m
+[32m[2025-01-03 18:11:41,654] [INFO] [basepage.py-40 line] ：等待耗时为：0.02692723274230957[0m
+[32m[2025-01-03 18:11:41,655] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 18:11:41,659] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 18:11:41,664] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 18:11:43,667] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 18:11:43,680] [INFO] [basepage.py-62 line] ：等待耗时为：0.011989116668701172[0m
+[32m[2025-01-03 18:11:43,681] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 18:11:43,687] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 18:11:43,752] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 18:11:43,759] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981611251831055[0m
+[32m[2025-01-03 18:11:43,759] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 18:11:43,764] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 18:11:43,809] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 18:11:43,816] [INFO] [basepage.py-62 line] ：等待耗时为：0.00698089599609375[0m
+[32m[2025-01-03 18:11:43,816] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 18:11:43,820] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：8[0m
+[32m[2025-01-03 18:11:43,861] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 18:11:43,868] [INFO] [basepage.py-62 line] ：等待耗时为：0.00698089599609375[0m
+[32m[2025-01-03 18:11:43,868] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:11:43,873] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:11:43,909] [INFO] [basepage.py-28 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 可见。[0m
+[32m[2025-01-03 18:11:44,444] [INFO] [basepage.py-40 line] ：等待耗时为：0.5348849296569824[0m
+[32m[2025-01-03 18:11:44,444] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 18:11:44,449] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[32m[2025-01-03 18:11:44,492] [INFO] [basepage.py-28 line] ：在 首页_等待退出元素可见 行为，等待元素：//span[text()='首页'] 可见。[0m
+[31m[2025-01-03 18:11:44,493] [ERROR] [basepage.py-34 line] ：等待元素可见失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 31, in wait_ele_visible
+    WebDriverWait(self.driver, timeout,poll_frequency).until(EC.visibility_of_element_located(locator))
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\support\wait.py", line 96, in until
+    value = method(self._driver)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 156, in _predicate
+    return _element_if_visible(driver.find_element(*locator))
+TypeError: find_element() takes from 1 to 3 positional arguments but 20 were given
+[32m[2025-01-03 18:11:44,627] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\首页_等待退出元素可见_2025-01-03-18-11-44.png[0m
+[32m[2025-01-03 18:13:30,368] [INFO] [basepage.py-28 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 可见。[0m
+[32m[2025-01-03 18:13:30,395] [INFO] [basepage.py-40 line] ：等待耗时为：0.026927947998046875[0m
+[32m[2025-01-03 18:13:30,396] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 18:13:30,401] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 18:13:30,406] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 18:13:32,467] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 18:13:32,480] [INFO] [basepage.py-62 line] ：等待耗时为：0.01196742057800293[0m
+[32m[2025-01-03 18:13:32,481] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 18:13:32,487] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 18:13:32,556] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 18:13:32,563] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981849670410156[0m
+[32m[2025-01-03 18:13:32,563] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 18:13:32,567] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 18:13:32,615] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 18:13:32,623] [INFO] [basepage.py-62 line] ：等待耗时为：0.007980108261108398[0m
+[32m[2025-01-03 18:13:32,623] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 18:13:32,627] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：1[0m
+[32m[2025-01-03 18:13:32,667] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 18:13:32,675] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981849670410156[0m
+[32m[2025-01-03 18:13:32,675] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:13:32,680] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:13:32,719] [INFO] [basepage.py-28 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 可见。[0m
+[32m[2025-01-03 18:13:33,260] [INFO] [basepage.py-40 line] ：等待耗时为：0.5403265953063965[0m
+[32m[2025-01-03 18:13:33,260] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 18:13:33,265] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[32m[2025-01-03 18:13:38,310] [INFO] [basepage.py-28 line] ：在 首页_等待退出元素可见 行为，等待元素：//span[text()='首页'] 可见。[0m
+[31m[2025-01-03 18:13:38,311] [ERROR] [basepage.py-34 line] ：等待元素可见失败！[0m
+Traceback (most recent call last):
+  File "D:\ME_Project\backstage_ui\common\basepage.py", line 31, in wait_ele_visible
+    WebDriverWait(self.driver, timeout,poll_frequency).until(EC.visibility_of_element_located(locator))
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\support\wait.py", line 96, in until
+    value = method(self._driver)
+  File "D:\py3.8.10\lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 156, in _predicate
+    return _element_if_visible(driver.find_element(*locator))
+TypeError: find_element() takes from 1 to 3 positional arguments but 20 were given
+[32m[2025-01-03 18:13:38,383] [INFO] [basepage.py-168 line] ：截图保存在：D:\ME_Project\backstage_ui\screenshots\首页_等待退出元素可见_2025-01-03-18-13-38.png[0m
+[32m[2025-01-03 18:15:16,530] [INFO] [basepage.py-28 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 可见。[0m
+[32m[2025-01-03 18:15:16,559] [INFO] [basepage.py-40 line] ：等待耗时为：0.027925729751586914[0m
+[32m[2025-01-03 18:15:16,559] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 18:15:16,568] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 18:15:16,572] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 18:15:18,360] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 18:15:18,386] [INFO] [basepage.py-62 line] ：等待耗时为：0.025928735733032227[0m
+[32m[2025-01-03 18:15:18,387] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 18:15:18,393] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 18:15:18,457] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 18:15:18,464] [INFO] [basepage.py-62 line] ：等待耗时为：0.00598454475402832[0m
+[32m[2025-01-03 18:15:18,464] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 18:15:18,468] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 18:15:18,514] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 18:15:18,521] [INFO] [basepage.py-62 line] ：等待耗时为：0.0069811344146728516[0m
+[32m[2025-01-03 18:15:18,521] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 18:15:18,525] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：0[0m
+[32m[2025-01-03 18:15:18,560] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 18:15:18,567] [INFO] [basepage.py-62 line] ：等待耗时为：0.00598454475402832[0m
+[32m[2025-01-03 18:15:18,568] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:15:18,572] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:15:18,606] [INFO] [basepage.py-28 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 可见。[0m
+[32m[2025-01-03 18:15:19,138] [INFO] [basepage.py-40 line] ：等待耗时为：0.5312702655792236[0m
+[32m[2025-01-03 18:15:19,138] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 18:15:19,142] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[32m[2025-01-03 18:15:24,187] [INFO] [basepage.py-28 line] ：在 首页_等待退出元素可见 行为，等待元素：('xpath', "//span[text()='首页']") 可见。[0m
+[32m[2025-01-03 18:15:24,201] [INFO] [basepage.py-40 line] ：等待耗时为：0.01386404037475586[0m
+[32m[2025-01-03 18:15:37,807] [INFO] [basepage.py-28 line] ：在 获取图片 行为，等待元素：('xpath', "//div[@class='login-code']/img") 可见。[0m
+[32m[2025-01-03 18:15:37,835] [INFO] [basepage.py-40 line] ：等待耗时为：0.027926206588745117[0m
+[32m[2025-01-03 18:15:37,836] [INFO] [basepage.py-81 line] ：在 获取图片 行为，查找元素：('xpath', "//div[@class='login-code']/img")[0m
+[32m[2025-01-03 18:15:37,840] [INFO] [basepage.py-141 line] ：在 获取图片 行为，获取元素 ('xpath', "//div[@class='login-code']/img") 的 src 属性值。[0m
+[32m[2025-01-03 18:15:37,844] [INFO] [basepage.py-149 line] ：属性值为：data:image/gif;base64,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[0m
+[32m[2025-01-03 18:15:39,571] [INFO] [basepage.py-50 line] ：在 输入账号 行为，等待元素：('xpath', "//input[@placeholder='账号']") 存在。[0m
+[32m[2025-01-03 18:15:39,586] [INFO] [basepage.py-62 line] ：等待耗时为：0.013959407806396484[0m
+[32m[2025-01-03 18:15:39,586] [INFO] [basepage.py-81 line] ：在 输入账号 行为，查找元素：('xpath', "//input[@placeholder='账号']")[0m
+[32m[2025-01-03 18:15:39,592] [INFO] [basepage.py-108 line] ：在 输入账号 行为，给元素：('xpath', "//input[@placeholder='账号']") 输入文本值：wally1[0m
+[32m[2025-01-03 18:15:39,656] [INFO] [basepage.py-50 line] ：在 输入密码 行为，等待元素：('xpath', "//input[@placeholder='密码']") 存在。[0m
+[32m[2025-01-03 18:15:39,663] [INFO] [basepage.py-62 line] ：等待耗时为：0.0069811344146728516[0m
+[32m[2025-01-03 18:15:39,663] [INFO] [basepage.py-81 line] ：在 输入密码 行为，查找元素：('xpath', "//input[@placeholder='密码']")[0m
+[32m[2025-01-03 18:15:39,666] [INFO] [basepage.py-108 line] ：在 输入密码 行为，给元素：('xpath', "//input[@placeholder='密码']") 输入文本值：Aa123456[0m
+[32m[2025-01-03 18:15:39,711] [INFO] [basepage.py-50 line] ：在 输入验证码 行为，等待元素：('xpath', "//input[@placeholder='验证码']") 存在。[0m
+[32m[2025-01-03 18:15:39,718] [INFO] [basepage.py-62 line] ：等待耗时为：0.0069811344146728516[0m
+[32m[2025-01-03 18:15:39,718] [INFO] [basepage.py-81 line] ：在 输入验证码 行为，查找元素：('xpath', "//input[@placeholder='验证码']")[0m
+[32m[2025-01-03 18:15:39,722] [INFO] [basepage.py-108 line] ：在 输入验证码 行为，给元素：('xpath', "//input[@placeholder='验证码']") 输入文本值：6[0m
+[32m[2025-01-03 18:15:39,757] [INFO] [basepage.py-50 line] ：在 点击登录 行为，等待元素：('xpath', "//span[text()='登 录']") 存在。[0m
+[32m[2025-01-03 18:15:39,764] [INFO] [basepage.py-62 line] ：等待耗时为：0.006981611251831055[0m
+[32m[2025-01-03 18:15:39,764] [INFO] [basepage.py-81 line] ：在 点击登录 行为，查找元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:15:39,768] [INFO] [basepage.py-97 line] ：在 点击登录 行为，点击元素：('xpath', "//span[text()='登 录']")[0m
+[32m[2025-01-03 18:15:39,805] [INFO] [basepage.py-28 line] ：在 输入谷歌验证码 行为，等待元素：('xpath', "//input[@placeholder='谷歌验证码']") 可见。[0m
+[32m[2025-01-03 18:15:40,334] [INFO] [basepage.py-40 line] ：等待耗时为：0.529080867767334[0m
+[32m[2025-01-03 18:15:40,334] [INFO] [basepage.py-81 line] ：在 输入谷歌验证码 行为，查找元素：('xpath', "//input[@placeholder='谷歌验证码']")[0m
+[32m[2025-01-03 18:15:40,339] [INFO] [basepage.py-108 line] ：在 输入谷歌验证码 行为，给元素：('xpath', "//input[@placeholder='谷歌验证码']") 输入文本值：123456[0m
+[32m[2025-01-03 18:15:45,391] [INFO] [basepage.py-28 line] ：在 首页_等待退出元素可见 行为，等待元素：('xpath', "//span[text()='首页']") 可见。[0m
+[32m[2025-01-03 18:15:45,414] [INFO] [basepage.py-40 line] ：等待耗时为：0.02196502685546875[0m

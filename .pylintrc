@@ -1,0 +1,21 @@
+[MASTER]
+disable=
+    C0111, # missing docstring
+    C0103, # invalid name
+    C0301, # line-too-long
+    C0330, # bad-continuation
+    C0116, # missing function docstring
+    C0115, # missing class docstring
+    R0903, # too-few-public-methods
+    R0913, # too-many-arguments
+    R0914, # too-many-locals
+    R0915, # too-many-statements
+    R0916, # too-many-branches
+    R0917, # too-many-return-statements
+    W0613, # unused-argument
+    W0621, # redefined-outer-name
+    W0622, # redefined-builtin
+    W0631, # undefined-loop-variable
+    W0703, # broad-except
+
+max-line-length=120

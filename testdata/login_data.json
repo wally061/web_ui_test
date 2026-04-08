@@ -1,0 +1,14 @@
+[
+  {
+    "user": "wally1",
+    "password": "Aa123456",
+    "google_ver_code": "123456",
+    "expected": "success"
+  },
+  {
+    "user": "wally2",
+    "password": "Aa123456",
+    "google_ver_code": "123456",
+    "expected": "success"
+  }
+]
